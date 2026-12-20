@@ -654,6 +654,8 @@ The following ideas are possible next steps. They are not implemented in the sup
 
 - **shreyansh94** — [@shreyansh94](https://github.com/shreyansh94)
 - **Deepti Ashwani** — [@deeptiashwani389](https://github.com/deeptiashwani389)
+- **Lakshita Kaushik** — [@Lakshita-Kaushik](https://github.com/Lakshita-Kaushik)
+- **Pallav Sahay** — [@PallavSahay](https://github.com/PallavSahay)
 
 ## License
 
