@@ -1,8 +1,32 @@
+<div align="center">
+
 # SafarNama
 
-SafarNama is a ride-sharing and travel-companion web application. Users can publish journeys, search for trips along a route, find compatible journeys, join cab rooms with available seats, exchange room messages, and record when they have reached their destination.
+**Your journey, made better.**
+A serverless ride-sharing and travel-companion web app for matching routes, sharing cab rooms, and coordinating trips together.
 
-The project contains a static HTML, CSS and JavaScript frontend, Python AWS Lambda handlers, and notes for Amazon API Gateway and DynamoDB. The frontend calls a JSON API using the Fetch API.
+<p>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-f59e0b?style=flat-square" alt="MIT License" /></a>
+  <img src="https://img.shields.io/badge/Frontend-HTML%20%7C%20CSS%20%7C%20JS-10263f?style=flat-square" alt="Frontend: HTML, CSS, JavaScript" />
+  <img src="https://img.shields.io/badge/Backend-Python%20AWS%20Lambda-3776ab?style=flat-square&logo=awslambda&logoColor=white" alt="Backend: Python AWS Lambda" />
+  <img src="https://img.shields.io/badge/API-Amazon%20API%20Gateway-ff4f8b?style=flat-square&logo=amazonapigateway&logoColor=white" alt="Amazon API Gateway" />
+  <img src="https://img.shields.io/badge/Database-Amazon%20DynamoDB-4053d6?style=flat-square&logo=amazondynamodb&logoColor=white" alt="Amazon DynamoDB" />
+</p>
+
+<p>
+  <a href="#features">Features</a> ·
+  <a href="#architecture">Architecture</a> ·
+  <a href="#getting-started">Getting Started</a> ·
+  <a href="#api-reference">API Reference</a> ·
+  <a href="#demo-video">Demo</a> ·
+  <a href="#contributors">Contributors</a>
+</p>
+
+</div>
+
+---
+
+**SafarNama** helps travelers find compatible companions heading the same way. Publish a journey with intermediate stops, search along route segments, discover matching trips, join shared cab rooms with live seat tracking, chat with fellow travelers, and mark yourself as reached on arrival — all built on a lightweight static frontend powered by a serverless **AWS Lambda**, **API Gateway**, and **DynamoDB** backend.
 
 ## Contents
 
