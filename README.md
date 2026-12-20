@@ -21,6 +21,7 @@ The project contains a static HTML, CSS and JavaScript frontend, Python AWS Lamb
 - [Implementation notes and limitations](#implementation-notes-and-limitations)
 - [Development guide](#development-guide)
 - [Project screenshots](#project-screenshots)
+- [Demo video](#demo-video)
 - [Future enhancements](#future-enhancements)
 - [License](#license)
 
@@ -626,6 +627,13 @@ Add your screenshots to a folder such as `docs/screenshots/` in the project root
 ### Room details and chat
 
 ![SafarNama room details and chat](docs/screenshots/room-chat.png)
+
+## Demo video
+
+Add a walkthrough video showing the main SafarNama flows (profile entry, posting a cab trip, searching routes, matching, joining a room, chat, and marking arrival).
+
+- **Watch demo:** `[SafarNama Demo Video](https://YOUR_DEMO_VIDEO_LINK)` *(replace with your YouTube, Google Drive, or Loom link)*
+- **Local file option:** Place a short MP4 recording at `docs/demo/safarnama-demo.mp4` and link to it here, or upload/drag the MP4 directly into GitHub's README editor to embed an inline video player.
 
 ## Future enhancements
 
