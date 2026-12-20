@@ -659,7 +659,7 @@ Add your screenshots to a folder such as `docs/screenshots/` in the project root
 
 Add a walkthrough video showing the main SafarNama flows (profile entry, posting a cab trip, searching routes, matching, joining a room, chat, and marking arrival).
 
-- **Watch demo:** `[SafarNama Demo Video](https://YOUR_DEMO_VIDEO_LINK)` *(replace with your YouTube, Google Drive, or Loom link)*
+- **Watch demo:** `https://youtu.be/yw6ykExmw6k?si=iNioOb0MohMndhK1
 - **Local file option:** Place a short MP4 recording at `docs/demo/safarnama-demo.mp4` and link to it here, or upload/drag the MP4 directly into GitHub's README editor to embed an inline video player.
 
 ## Future enhancements
