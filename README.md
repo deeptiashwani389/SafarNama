@@ -651,11 +651,9 @@ The following ideas are possible next steps. They are not implemented in the sup
 
 ## License
 
-The supplied archive does not include a license file. The project owner can choose a license and add a `LICENSE` file to the project root when the usage and distribution terms are decided.
-
-Until a license is provided, consult the project owner for permission to reuse or distribute the code.
+This project is licensed under the [MIT License](LICENSE).
 
 
 ## Project status
 
-This README describes the files supplied in the SafarNama archive. Deployment and live API behavior have not been verified. No license file was included in the supplied archive.
+This README describes the files in the SafarNama repository. Deployment and live API behavior have not been verified in this document.
