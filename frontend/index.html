@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#10263f">
+  <title>SafarNama — Smart Ride Sharing</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="topbar">
+    <a href="#" class="brand" data-screen="dashboard">
+      <span class="brand-icon">S</span>
+      <span>SafarNama</span>
+    </a>
+
+    <nav id="mainNav" class="nav hidden">
+      <button data-screen="dashboard">Dashboard</button>
+      <button data-screen="search">Search Trips</button>
+      <button data-screen="myTrips">My Trips</button>
+      <button data-screen="matches">Matches</button>
+      <button id="logoutBtn" class="nav-logout">Logout</button>
+    </nav>
+  </header>
+
+  <main class="container">
+
+    <!-- LOGIN -->
+    <section id="loginScreen" class="screen">
+      <div class="login-layout">
+        <div class="login-info">
+          <span class="eyebrow">TRAVEL TOGETHER</span>
+          <h1>Your journey,<br>made better.</h1>
+          <p>Find travel companions, share rides and make every journey easier with SafarNama.</p>
+        </div>
+
+        <form id="loginForm" class="panel login-panel">
+          <h2>Welcome to SafarNama</h2>
+          <p class="muted">Enter your details to continue.</p>
+
+          <label for="loginName">Full name</label>
+          <input id="loginName" type="text" placeholder="Enter your name" required>
+
+          <label for="loginEmail">Email address</label>
+          <input id="loginEmail" type="email" placeholder="Enter your email" required>
+
+          <label for="loginGender">Gender</label>
+          <select id="loginGender" required>
+            <option value="">Select gender</option>
+            <option value="female">Female</option>
+            <option value="male">Male</option>
+            <option value="undisclosed">Prefer not to say</option>
+          </select>
+
+          <button type="submit" class="btn btn-primary full-btn" id="loginBtn">
+            Continue
+          </button>
+
+          <p class="small muted">
+            Gender is self-declared and used to apply Women Only trip restrictions.
+          </p>
+        </form>
+      </div>
+    </section>
+
+    <!-- DASHBOARD -->
+    <section id="dashboardScreen" class="screen hidden">
+      <div class="page-heading">
+        <div>
+          <span class="eyebrow">YOUR JOURNEY STARTS HERE</span>
+          <h1 id="welcomeHeading">Welcome!</h1>
+          <p class="muted">Post a trip or find a journey that matches your plans.</p>
+        </div>
+      </div>
+
+      <div class="dashboard-grid">
+        <form id="tripForm" class="panel">
+          <div class="section-heading">
+            <div>
+              <h2>Post a Trip</h2>
+              <p class="muted">Share your journey with others.</p>
+            </div>
+          </div>
+
+          <div class="form-grid">
+
+            <div class="form-group">
+              <label for="tripName">Name</label>
+              <input id="tripName" type="text" placeholder="Your name">
+            </div>
+
+            <div class="form-group">
+              <label for="tripMode">Travel mode</label>
+              <select id="tripMode" required>
+                <option value="cab">Cab</option>
+                <option value="bus">Bus</option>
+                <option value="train">Train</option>
+                <option value="other">Other</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="tripFrom">From</label>
+              <input id="tripFrom" type="text" placeholder="Starting city" required>
+            </div>
+
+            <div class="form-group">
+              <label for="tripTo">To</label>
+              <input id="tripTo" type="text" placeholder="Destination city" required>
+            </div>
+
+            <div class="form-group full-width">
+              <label for="tripStops">Intermediate stops</label>
+              <input id="tripStops" type="text" placeholder="Agra, Mathura (comma separated)">
+            </div>
+
+            <div class="form-group">
+              <label for="tripDate">Travel date</label>
+              <input id="tripDate" type="date" required>
+            </div>
+
+            <div class="form-group">
+              <label for="tripTime">Departure time</label>
+              <input id="tripTime" type="time" required>
+            </div>
+
+            <div class="form-group">
+              <label for="tripPickup">Pickup point</label>
+              <input id="tripPickup" type="text" placeholder="Pickup location" required>
+            </div>
+
+            <div class="form-group">
+              <label for="tripDrop">Drop point</label>
+              <input id="tripDrop" type="text" placeholder="Drop location" required>
+            </div>
+
+            <div class="form-group">
+              <label for="tripLuggage">Luggage</label>
+              <select id="tripLuggage">
+                <option value="light">Light</option>
+                <option value="medium">Medium</option>
+                <option value="heavy">Heavy</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="tripFare">Total fare (optional)</label>
+              <input id="tripFare" type="number" min="0" placeholder="Enter fare">
+            </div>
+
+            <div class="form-group full-width">
+              <label for="tripEmergencyEmail">Emergency email (optional)</label>
+              <input id="tripEmergencyEmail" type="email" placeholder="Emergency contact email">
+            </div>
+
+            <div class="form-group full-width checkbox-group">
+              <input id="tripWomenOnly" type="checkbox">
+              <label for="tripWomenOnly">Women Only trip</label>
+            </div>
+
+          </div>
+
+          <button type="submit" class="btn btn-primary full-btn" id="postTripBtn">
+            Post Trip
+          </button>
+        </form>
+
+        <div class="side-column">
+
+          <div class="panel quick-panel">
+            <span class="quick-icon">⌕</span>
+            <h2>Find a Trip</h2>
+            <p class="muted">Search journeys by route and date without posting your own trip.</p>
+            <button class="btn btn-secondary full-btn" data-screen="search">
+              Search Trips
+            </button>
+          </div>
+
+          <div class="panel quick-panel">
+            <span class="quick-icon">↗</span>
+            <h2>Find Matches</h2>
+            <p class="muted">Find other trips compatible with your posted journey.</p>
+            <button class="btn btn-secondary full-btn" id="dashboardMatchesBtn">
+              Find Matches
+            </button>
+          </div>
+
+          <div class="panel quick-panel">
+            <span class="quick-icon">▤</span>
+            <h2>My Journeys</h2>
+            <p class="muted">View trips you have posted or joined.</p>
+            <button class="btn btn-secondary full-btn" data-screen="myTrips">
+              View My Trips
+            </button>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- SEARCH TRIPS -->
+    <section id="searchScreen" class="screen hidden">
+      <div class="page-heading">
+        <div>
+          <span class="eyebrow">DISCOVER JOURNEYS</span>
+          <h1>Search Trips</h1>
+          <p class="muted">Find a trip that fits your route and schedule.</p>
+        </div>
+      </div>
+
+      <form id="searchForm" class="panel search-form">
+        <div class="form-grid">
+
+          <div class="form-group">
+            <label for="searchFrom">From</label>
+            <input id="searchFrom" type="text" placeholder="Starting city" required>
+          </div>
+
+          <div class="form-group">
+            <label for="searchTo">To</label>
+            <input id="searchTo" type="text" placeholder="Destination city" required>
+          </div>
+
+          <div class="form-group">
+            <label for="searchDate">Date</label>
+            <input id="searchDate" type="date" required>
+          </div>
+
+        </div>
+
+        <button type="submit" class="btn btn-primary" id="searchBtn">
+          Search Trips
+        </button>
+      </form>
+
+      <div class="results-heading">
+        <h2>Available Trips</h2>
+        <span id="searchCount" class="muted"></span>
+      </div>
+
+      <div id="searchResults" class="cards-grid">
+        <p class="muted">Search for a route to see available trips.</p>
+      </div>
+    </section>
+
+    <!-- MATCHES -->
+    <section id="matchesScreen" class="screen hidden">
+      <div class="page-heading">
+        <div>
+          <span class="eyebrow">COMPATIBLE JOURNEYS</span>
+          <h1>Trip Matches</h1>
+          <p class="muted">Trips matching your posted journey.</p>
+        </div>
+      </div>
+
+      <div id="matchesList" class="cards-grid">
+        <p class="muted">Post a trip and select Find Matches to see results.</p>
+      </div>
+    </section>
+
+    <!-- MY TRIPS -->
+    <section id="myTripsScreen" class="screen hidden">
+      <div class="page-heading heading-with-action">
+        <div>
+          <span class="eyebrow">YOUR BOOKINGS</span>
+          <h1>My Trips</h1>
+          <p class="muted">All trips you have posted or joined.</p>
+        </div>
+
+        <button id="refreshMyTripsBtn" class="btn btn-secondary">
+          Refresh
+        </button>
+      </div>
+
+      <h2 class="subheading">Trips Posted by Me</h2>
+
+      <div id="postedTripsList" class="cards-grid">
+        <p class="muted">Loading your trips...</p>
+      </div>
+
+      <h2 class="subheading">Trips Joined by Me</h2>
+
+      <div id="joinedTripsList" class="cards-grid">
+        <p class="muted">Loading your trips...</p>
+      </div>
+    </section>
+
+    <!-- ROOM -->
+    <section id="roomScreen" class="screen hidden">
+      <div class="page-heading">
+        <div>
+          <span class="eyebrow">YOUR TRAVEL GROUP</span>
+          <h1>Room Details</h1>
+          <p class="muted">View room members and update your journey status.</p>
+        </div>
+      </div>
+
+      <div id="roomDetails" class="panel">
+        <p class="muted">Loading room details...</p>
+      </div>
+
+      <div class="room-actions">
+        <button id="reachedBtn" class="btn btn-primary">
+          I Reached
+        </button>
+
+        <button id="leaveRoomBtn" class="btn btn-danger">
+          Leave Room
+        </button>
+
+        <button class="btn btn-secondary" data-screen="myTrips">
+          Back to My Trips
+        </button>
+      </div>
+    </section>
+
+    <!-- SUCCESS -->
+    <section id="successScreen" class="screen hidden">
+      <div class="panel success-panel">
+        <div class="success-icon">✓</div>
+
+        <h1>Trip Posted Successfully!</h1>
+
+        <p class="muted">Your journey has been added to SafarNama.</p>
+
+        <button class="btn btn-primary" data-screen="myTrips">
+          View My Trips
+        </button>
+
+        <button class="btn btn-secondary" data-screen="dashboard">
+          Post Another Trip
+        </button>
+      </div>
+    </section>
+
+  </main>
+
+  <div id="toast" class="toast hidden"></div>
+
+  <!-- JavaScript files -->
+  <script src="js/api.js"></script>
+  <script src="js/script.js"></script>
+
+</body>
+</html>
