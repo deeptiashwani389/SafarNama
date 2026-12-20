@@ -23,6 +23,7 @@ The project contains a static HTML, CSS and JavaScript frontend, Python AWS Lamb
 - [Project screenshots](#project-screenshots)
 - [Demo video](#demo-video)
 - [Future enhancements](#future-enhancements)
+- [Contributors](#contributors)
 - [License](#license)
 
 ## Features
@@ -648,6 +649,11 @@ The following ideas are possible next steps. They are not implemented in the sup
 | Ratings and feedback | Let participants share feedback after a completed journey. |
 | Accessibility improvements | Expand keyboard navigation, screen-reader support and readable interface states. |
 | More automated tests | Cover trip creation, matching, room capacity, cancellations and message workflows. |
+
+## Contributors
+
+- **shreyansh94** — [@shreyansh94](https://github.com/shreyansh94)
+- **Deepti Ashwani** — [@deeptiashwani389](https://github.com/deeptiashwani389)
 
 ## License
 
