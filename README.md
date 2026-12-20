@@ -5,6 +5,8 @@
 **Your journey, made better.**
 A serverless ride-sharing and travel-companion web app for matching routes, sharing cab rooms, and coordinating trips together.
 
+🌐 **Live Demo:** [SafarNama – Open Application](https://final-i0q9ao.amplify.app/)
+
 <p>
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-f59e0b?style=flat-square" alt="MIT License" /></a>
   <img src="https://img.shields.io/badge/Frontend-HTML%20%7C%20CSS%20%7C%20JS-10263f?style=flat-square" alt="Frontend: HTML, CSS, JavaScript" />
